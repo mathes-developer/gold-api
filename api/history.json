@@ -478,5 +478,11 @@
     "gold_22k_today": 12010.0,
     "gold_24k_today": 13102.0,
     "silver_today_per_gram": 170.0
+  },
+  {
+    "date": "2026-12-10",
+    "gold_22k_today": 12025.0,
+    "gold_24k_today": 13118.0,
+    "silver_today_per_gram": 175.0
   }
 ]
