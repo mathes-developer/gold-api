@@ -1,23 +1,30 @@
 {
   "city": "Chennai",
   "currency": "INR",
-  "last_updated": "2026-12-13T17:07:41Z",
-  "date": "2026-12-13",
+  "last_updated": "2026-12-14T18:41:06Z",
+  "date": "2026-12-14",
   "gold": {
     "unit": "per_gram",
     "summary": {
       "22k": {
-        "today": 11860.0,
+        "today": 11775.0,
         "yesterday": 11860.0,
         "week_ago": 12010.0
       },
       "24k": {
-        "today": 12938.0,
+        "today": 12846.0,
         "yesterday": 12938.0,
         "week_ago": 13102.0
       }
     },
     "last_10_days": [
+      {
+        "date": "2026-12-14",
+        "24k_per_gram": 12846.0,
+        "22k_per_gram": 11775.0,
+        "24k_change": null,
+        "22k_change": null
+      },
       {
         "date": "2026-12-13",
         "24k_per_gram": 12938.0,
@@ -29,8 +36,8 @@
         "date": "2026-12-12",
         "24k_per_gram": 12938.0,
         "22k_per_gram": 11860.0,
-        "24k_change": null,
-        "22k_change": null
+        "24k_change": 87.0,
+        "22k_change": 80.0
       },
       {
         "date": "2026-12-11",
@@ -50,8 +57,8 @@
         "date": "2026-12-09",
         "24k_per_gram": 13102.0,
         "22k_per_gram": 12010.0,
-        "24k_change": 0.0,
-        "22k_change": 0.0
+        "24k_change": null,
+        "22k_change": null
       },
       {
         "date": "2026-12-08",
@@ -78,15 +85,8 @@
         "date": "2026-12-05",
         "24k_per_gram": 13200.0,
         "22k_per_gram": 12100.0,
-        "24k_change": null,
-        "22k_change": null
-      },
-      {
-        "date": "2026-12-04",
-        "24k_per_gram": 12715.0,
-        "22k_per_gram": 11655.0,
-        "24k_change": -278.0,
-        "22k_change": -255.0
+        "24k_change": 485.0,
+        "22k_change": 445.0
       }
     ]
   },
@@ -94,9 +94,17 @@
     "summary": {
       "today": 170.0,
       "yesterday": 170.0,
-      "week_ago": 175.0
+      "week_ago": 170.0
     },
     "last_10_days": [
+      {
+        "date": "2026-12-14",
+        "per_gram": 170.0,
+        "per_10g": 1700.0,
+        "per_100g": 17000.0,
+        "per_kg": 170000.0,
+        "change_per_kg": 0.0
+      },
       {
         "date": "2026-12-13",
         "per_gram": 170.0,
@@ -163,14 +171,6 @@
       },
       {
         "date": "2026-12-05",
-        "per_gram": 175.0,
-        "per_10g": 1750.0,
-        "per_100g": 17500.0,
-        "per_kg": 175000.0,
-        "change_per_kg": 0.0
-      },
-      {
-        "date": "2026-12-04",
         "per_gram": 175.0,
         "per_10g": 1750.0,
         "per_100g": 17500.0,
